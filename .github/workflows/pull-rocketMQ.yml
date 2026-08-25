@@ -6,10 +6,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Pull image
-        run: docker pull apache/rocketmq:5.2.0
+        run: docker pull apache/rocketmq:5.5.0
 
       - name: Save image
-        run: docker save apache/rocketmq:5.2.0 > rocketmq.tar
+        run: docker save apache/rocketmq:5.5.0 > rocketmq.tar
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
